@@ -1,0 +1,78 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 YaBrowser/25.12.0.0 Safari/537.36" version="29.2.9">
+  <diagram name="Page-1" id="-H_mtQnk-PTXWXPvYvuk">
+    <mxGraphModel dx="1427" dy="907" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zA23MoTUsTF4_91t8viU-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="pymongo-api" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="WuSWl-WW8Pk83uUDnTQI-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="config-srv" vertex="1">
+          <mxGeometry height="60" width="120" x="710" y="183" as="geometry" />
+        </mxCell>
+        <mxCell id="WuSWl-WW8Pk83uUDnTQI-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="driver" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="183" as="geometry" />
+        </mxCell>
+        <mxCell id="WuSWl-WW8Pk83uUDnTQI-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="router" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="293" as="geometry" />
+        </mxCell>
+        <mxCell id="WuSWl-WW8Pk83uUDnTQI-5" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=23;" value="Shard-1" vertex="1">
+          <mxGeometry height="210" width="200" x="260" y="413" as="geometry" />
+        </mxCell>
+        <mxCell id="ig-yD8qUn474uSYBTPdW-2" parent="WuSWl-WW8Pk83uUDnTQI-5" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="MongoDB" vertex="1">
+          <mxGeometry height="80" width="60" x="70" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="WuSWl-WW8Pk83uUDnTQI-7" edge="1" parent="1" source="WuSWl-WW8Pk83uUDnTQI-2" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="WuSWl-WW8Pk83uUDnTQI-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="353" as="sourcePoint" />
+            <mxPoint x="610" y="303" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WuSWl-WW8Pk83uUDnTQI-8" edge="1" parent="1" source="WuSWl-WW8Pk83uUDnTQI-5" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="383" />
+              <mxPoint x="550" y="383" />
+              <mxPoint x="740" y="383" />
+            </Array>
+            <mxPoint x="560" y="353" as="sourcePoint" />
+            <mxPoint x="740" y="413" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WuSWl-WW8Pk83uUDnTQI-9" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="WuSWl-WW8Pk83uUDnTQI-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="383" as="sourcePoint" />
+            <mxPoint x="610" y="303" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WuSWl-WW8Pk83uUDnTQI-22" edge="1" parent="1" source="WuSWl-WW8Pk83uUDnTQI-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="WuSWl-WW8Pk83uUDnTQI-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="920" y="518" />
+              <mxPoint x="920" y="328" />
+              <mxPoint x="770" y="328" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WuSWl-WW8Pk83uUDnTQI-15" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=23;" value="Shard-2" vertex="1">
+          <mxGeometry height="210" width="200" x="640" y="413" as="geometry" />
+        </mxCell>
+        <mxCell id="ig-yD8qUn474uSYBTPdW-1" parent="WuSWl-WW8Pk83uUDnTQI-15" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="MongoDB" vertex="1">
+          <mxGeometry height="80" width="60" x="70" y="67" as="geometry" />
+        </mxCell>
+        <mxCell id="WuSWl-WW8Pk83uUDnTQI-19" edge="1" parent="1" source="WuSWl-WW8Pk83uUDnTQI-5" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="WuSWl-WW8Pk83uUDnTQI-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="363" as="sourcePoint" />
+            <mxPoint x="610" y="313" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WuSWl-WW8Pk83uUDnTQI-21" edge="1" parent="1" source="WuSWl-WW8Pk83uUDnTQI-2" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="WuSWl-WW8Pk83uUDnTQI-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="463" as="sourcePoint" />
+            <mxPoint x="610" y="413" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
